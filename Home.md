@@ -1,3 +1,5 @@
+![banner2](banner2.png)
+
 # Computational Astrophysics and Cosmology
 
 Welcome to the Computational Astrophysics and Cosmology course wiki!
