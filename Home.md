@@ -31,12 +31,14 @@ There is no specific restriction on the use of AI tools (GitHub Copilot, ChatGPT
 
 ## Lesson Calendar
 
-- [28/02/24](Lesson1.md)
+
+
+
 
 ## Resources
 In the following you can find a list of useful resources.
 
-### Useful links:
+### Useful links
 
 - [AulaWeb](https://2023.aulaweb.unige.it/enrol/index.php?id=12219)
 
