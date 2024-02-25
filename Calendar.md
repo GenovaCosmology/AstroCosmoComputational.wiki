@@ -37,5 +37,3 @@
 |	27	|	28	|	29	|	30	|	31	|		|		|
 
 
-## List of lessons
-- [28/02/24](Lessons/lesson1.md)
