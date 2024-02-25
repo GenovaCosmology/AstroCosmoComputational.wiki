@@ -1,4 +1,4 @@
-# Lesson #1 - 28/02/2024
+# Introduction & setup - 28/02/2024
 
 This introductory lecture will set the stage for the course.
 
