@@ -1,3 +1,3 @@
-- [Home](Home.md)
-- [Calendar](Calendar.md)
-- [Lessons](Lessons/Lessons.md)
+- [Home](Home)
+- [Calendar](Calendar)
+- [Lessons](Lessons/lessons)
