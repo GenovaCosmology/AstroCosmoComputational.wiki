@@ -1,0 +1,44 @@
+# Introduction & setup - 28/02/2024
+
+This introductory lecture will set the stage for the course.
+
+## Description
+
+- Course presentation
+  - Program
+  - Structure of the lectures
+  - Practice and exercises
+  - Exam 
+- Coding practices
+  - Python
+  - Anaconda / environments
+  - Visual Studio Code
+  - Git
+ 
+## Exercises
+
+### First exercises
+
+- Create a branch from the official repository.
+- Add a folder with your name.
+- Push to branch and ask for merge request (TBD).
+
+### Second exercise
+
+- Install Anaconda.
+- Create an environment with the `environment.yml´ file.
+
+### Third exercise
+
+- Create a Python module which implements a customised logger (AKA print alternative, see example).
+- Add docstring documentation.
+- Push to your branch and ask for merge request.
+
+### BONUS exercises
+
+Add (local) Sphinx documentation to your module.
+
+## Slides
+
+## Video
+
