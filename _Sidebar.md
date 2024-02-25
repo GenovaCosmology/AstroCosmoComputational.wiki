@@ -1,2 +1,3 @@
-- [Home](wiki/Home.md)
-- [Calendar](wiki/Calendar.md)
+- [Home](Home.md)
+- [Calendar](Calendar.md)
+- [Lessons](Lessons/Lessons.md)
