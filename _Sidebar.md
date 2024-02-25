@@ -1,3 +1,3 @@
 - [Home](Home)
 - [Calendar](Calendar)
-- [Lessons](Lessons/lessonlist)
+- [Lessons](lessonlist)
