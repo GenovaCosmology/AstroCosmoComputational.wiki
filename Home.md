@@ -32,13 +32,16 @@ A few weeks before the end of the lesson cycle (~ mid-May), we will present the 
 These projects will cover (most of) the topics discussed in the course. 
 There will be individual projects and group projects. More detailed information will come.
 
-### Exercises and code sharing
+### Practice
+
 There will typically be three increasing difficulty exercises: the first will be covered during the lesson, and the other two are left for the student. It would be good to complete the exercises before the next one is presented, but it's not mandatory. It's, of course, needed to complete them all for the final exam. 
 
 The exercises will be split into different folders, one per lesson.
 Students should create their branch and upload the results of the exercises in that folder.
 
 **The use of git for code sharing is mandatory**. 
+
+Sharing of data TBD
 
 ## Coding suggestions
 
@@ -66,3 +69,5 @@ In the following you can find a list of useful resources.
 - [VSCode](https://code.visualstudio.com/)
 - [Git tutorial](https://git-scm.com/docs/gittutorial)
 - [Git beginner guide](https://rogerdudler.github.io/git-guide/)
+
+### Python packages documentation
