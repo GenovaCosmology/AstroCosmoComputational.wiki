@@ -54,7 +54,7 @@ There is no specific restriction on the use of AI tools (GitHub Copilot, ChatGPT
 
 ## Lesson Calendar
 
-Go to [calendar](Calendar.md)!
+Go to [calendar](Calendar)!
 
 ## Resources
 In the following you can find a list of useful resources.
