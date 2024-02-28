@@ -40,5 +40,7 @@ Add (local) Sphinx documentation to your module.
 
 ## Slides
 
+[Link to slides](https://docs.google.com/presentation/d/15DRj6lr7uf7VRkfoaP0apv_Jhm30CDv1haJrl2ArKoE/edit?usp=sharing)
+
 ## Video
 
