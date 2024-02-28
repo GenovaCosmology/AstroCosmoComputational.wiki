@@ -49,6 +49,8 @@ Add (local) Sphinx documentation to your module.
 Switch to mamba solver (to speed up conda stuff)
 
 conda config --add channels conda-forge
+
 conda update -n base --all
+
 conda install -n base mamba
 
