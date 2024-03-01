@@ -46,11 +46,9 @@ Add (local) Sphinx documentation to your module.
 
 ## Tips
 
-Switch to mamba solver (to speed up conda stuff)
+For your Anaconda Nightmares
+https://www.anaconda.com/blog/conda-is-fast-now
 
-conda config --add channels conda-forge
+Switch to mamba solver (to speed up conda stuff)!
 
-conda update -n base --all
-
-conda install -n base mamba
 
