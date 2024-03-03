@@ -48,5 +48,7 @@ Then, you will apply the integration routine to three Astro&Cosmo science cases.
 [Basics of fixed-point quadrature](https://math.libretexts.org/Courses/Mount_Royal_University/MATH_2200%3A_Calculus_for_Scientists_II/2%3A_Techniques_of_Integration/2.5%3A_Numerical_Integration_-_Midpoint%2C_Trapezoid%2C_Simpson's_rule)
 
 [Link to Pantheon+ resources](https://github.com/PantheonPlusSH0ES/PantheonPlusSH0ES.github.io)
+
 [Distance measures in cosmology - Hogg 1999](https://arxiv.org/abs/astro-ph/9905116)
+
 [Planck 2018 results](https://arxiv.org/abs/1807.06209)
