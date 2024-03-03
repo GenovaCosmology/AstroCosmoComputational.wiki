@@ -24,8 +24,8 @@ Then, you will apply the integration routine to three Astro&Cosmo science cases.
 
 ### Second exercise
 
-- Integrate Navarro-Frank-White density profile for haloes to get $M(<r)$.
-- Plot $M(<r)$ for different combinations of NFW profile parameters.
+- Integrate Navarro-Frank-White density profile for haloes to get M(<r).
+- Plot M(<r) for different combinations of NFW profile parameters.
 
 ### Third exercise
 
