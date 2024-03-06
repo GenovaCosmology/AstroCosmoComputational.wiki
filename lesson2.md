@@ -45,7 +45,10 @@ Then, you will apply the integration routine to three Astro&Cosmo science cases.
 ## Video
 
 ## Resources
+
 [Basics of fixed-point quadrature](https://math.libretexts.org/Courses/Mount_Royal_University/MATH_2200%3A_Calculus_for_Scientists_II/2%3A_Techniques_of_Integration/2.5%3A_Numerical_Integration_-_Midpoint%2C_Trapezoid%2C_Simpson's_rule)
+
+[NED calculator - for cosmological calculations](https://astro.ucla.edu/~wright/CosmoCalc.html)
 
 [Link to Pantheon+ resources](https://github.com/PantheonPlusSH0ES/PantheonPlusSH0ES.github.io)
 
