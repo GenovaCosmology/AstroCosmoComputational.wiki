@@ -59,6 +59,17 @@ Go to [calendar](Calendar)!
 ## Resources
 In the following you can find a list of useful resources.
 
+
+### Useful commands:
+
+- Align personal branch with main:
+  > git checkout main
+  > git pull
+  > git checkout your-branch
+  > git merge main 
+- Update acc-env with new version of environment.yml file:
+  > conda env update -f environment.yml
+
 ### Useful links
 
 - [AulaWeb](https://2023.aulaweb.unige.it/enrol/index.php?id=12219)
@@ -69,5 +80,3 @@ In the following you can find a list of useful resources.
 - [VSCode](https://code.visualstudio.com/)
 - [Git tutorial](https://git-scm.com/docs/gittutorial)
 - [Git beginner guide](https://rogerdudler.github.io/git-guide/)
-
-### Python packages documentation
