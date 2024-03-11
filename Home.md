@@ -63,12 +63,16 @@ In the following you can find a list of useful resources.
 ### Useful commands:
 
 - Align personal branch with main:
-  > git checkout main
-  > git pull
-  > git checkout your-branch
-  > git merge main 
+  ```
+  git checkout main
+  git pull
+  git checkout your-branch
+  git merge main 
+  ```
 - Update acc-env with new version of environment.yml file:
-  > conda env update -f environment.yml
+  ```
+  conda env update -f environment.yml
+  ```
 
 ### Useful links
 
