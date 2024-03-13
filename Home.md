@@ -77,6 +77,7 @@ In the following you can find a list of useful resources.
 ### Useful links
 
 - [AulaWeb](https://2023.aulaweb.unige.it/enrol/index.php?id=12219)
+- [Teams](https://teams.microsoft.com/l/team/19%3Aiiq-UCu5a5vxOaBxjQYrX4l1Fs0i_BzNbcyDXzOQ4iI1%40thread.tacv2/conversations?groupId=85229487-caa2-4f27-898c-d615ade5b7bf&tenantId=6cd36f83-1a02-442d-972f-2670cb5e9b1a)
 
 ### Tools for development
 - [Python coding standards](https://peps.python.org/pep-0008/) 
