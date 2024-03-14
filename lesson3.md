@@ -20,7 +20,8 @@ To create the redshifts, use:
 z_ref = np.arange(0, 2, 0.01)+0.01/2
 ```
 
-After computing the comoving distances, save them into a file ("comoving_distances.txt") and store it in Students/YourName/Lesson2/Exercise3/
+After computing the comoving distances, save them into a file ("comoving_distances.txt") and store it in Students/YourName/Lesson2/Exercise3/.
+
 If you want to use a header, include it in this way:
 ```
 # z dc_LCDM dc_wCDM
