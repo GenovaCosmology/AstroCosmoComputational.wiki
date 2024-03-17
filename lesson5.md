@@ -1,4 +1,4 @@
-# Interpolation - 13/03/2024
+# Numerical derivatives - 13/03/2024
 
 This lecture will introduce concepts of numerical differentiation via finite differences and A&C applications. 
 
