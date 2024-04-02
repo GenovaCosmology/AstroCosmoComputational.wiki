@@ -1,4 +1,4 @@
-# Statistics - 13/03/2024
+# Statistics - 18/03/2024
 
 This lecture is a review of stastistics.
 These concepts are key to learn how to handle results on your experiments, 
@@ -15,4 +15,4 @@ Play with a 2D distributions of your choice and compute:
 
 ## Slides
 
-[Link to notes](stats_lect.pdf)
+[Link to notes](https://drive.google.com/file/d/12Gh11NtUCHMwh4pxpS-J_L8TuNJ0dDwu/view?usp=sharing)
