@@ -15,4 +15,8 @@ Play with a 2D distributions of your choice and compute:
 
 ## Slides
 
-[Link to notes](https://drive.google.com/file/d/12Gh11NtUCHMwh4pxpS-J_L8TuNJ0dDwu/view?usp=sharing)
+[Link to notes](stats_lect.pdf)
+
+## Resources
+
+[Matrix cookbook](https://www.math.uwaterloo.ca/~hwolkowi/matrixcookbook.pdf)
