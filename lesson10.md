@@ -22,7 +22,7 @@ We will cover different topics for this scope, and train our knowledge on the gr
 
 ## Slides
 
-[Link to slides](https://docs.google.com/presentation/d/1I5RsOE2crs8iReTKNdr25wjtbU7Fn18HQHuT-R-TLjo/edit?usp=sharing)
+Link to slides
 
 ## Video
 
@@ -35,3 +35,5 @@ We will cover different topics for this scope, and train our knowledge on the gr
 [Derivation of AIC](https://iowabiostat.github.io/research-highlights/joe/Cavanaugh_Neath_2019.pdf)
 
 [Derivation of DIC](https://academic.oup.com/jrsssb/article/64/4/583/7098621?login=false)
+
+[BAO data](https://www.sdss4.org/science/final-bao-and-rsd-measurements/)
