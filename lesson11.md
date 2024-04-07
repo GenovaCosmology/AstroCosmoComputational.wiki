@@ -1,6 +1,6 @@
 # Model Selection - 08/04/2024
 
-In this lecture we will discuss clustering from a numerical point of view.
+In this lecture we will discuss 3D clustering.
 In particular, we discuss the techniques to estimate two-point correlation function from
 a density field.
 
@@ -10,6 +10,8 @@ We will cover different topics for this scope, and train our knowledge on the gr
 
 - The problem
 - Configuration space VS Fourier Space
+- Approximate mocks
+- Discriteness - Galaxy surveys
 - Estimators: statistical properties
 - Numerical Implementation
     - FFT
@@ -18,9 +20,9 @@ We will cover different topics for this scope, and train our knowledge on the gr
 
 ## Slides
 
-[Link to slides](https://docs.google.com/presentation/d/1QHiIF_3VOT3bANYj_Py9Y5E1_QWgREbUzsBRl93qvZY/edit?usp=sharing)
-
 ## Video
 
 ## Resources
 
+[Power spectrum](https://arxiv.org/abs/astro-ph/0503603)
+[General review](https://www.mv.helsinki.fi/home/hkurkisu/GSC1.pdf)
